@@ -1,8 +1,8 @@
 print(' Odd and Even calculator')
 
-num = int(input('Enter your first number:'))
+number = int(input('Enter your first number:'))
 
-if num % 2 == 0:
+if number % 2 == 0:
     print('Even')
 
 else:
